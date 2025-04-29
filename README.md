@@ -1,4 +1,4 @@
-# BigTreeTech SKR-mini-E3 V1.2
+# classifying_concord
 
 > **USE THIS FIRMWARE AT YOUR OWN PERIL**
 >
