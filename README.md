@@ -1,4 +1,4 @@
-# classifying_concord
+# bit
 
 > **USE THIS FIRMWARE AT YOUR OWN PERIL**
 >
